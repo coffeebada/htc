@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/htc/static/css/main.530cfb33.css",
+    "main.js": "/htc/static/js/main.f2db896e.js",
+    "index.html": "/htc/index.html",
+    "main.530cfb33.css.map": "/htc/static/css/main.530cfb33.css.map",
+    "main.f2db896e.js.map": "/htc/static/js/main.f2db896e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.530cfb33.css",
+    "static/js/main.f2db896e.js"
+  ]
+}
